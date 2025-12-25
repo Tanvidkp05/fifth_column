@@ -1,0 +1,35 @@
+ .project-card {
+          cursor: pointer;
+        }
+        .overlay {
+          position: absolute;
+          top: 0;
+          left: 0;
+          width: 100%;
+          height: 100%;
+          background-color: rgba(0, 0, 0, 0.5);
+          opacity: 0;
+          transition: opacity 0.3s ease-in-out;
+        }
+        .project-card:hover .overlay {
+          opacity: 1;
+        }
+      
+  /* @media (max-width: 430px) {
+    .container{
+      padding-left: 0px !important;
+    }
+  } */
+
+  @media (max-width: 430px) {
+  .project-container {
+    width: 100vw !important;
+    margin-left: 0px !important;
+  }
+}
+
+/* architecture.jsx */
+.padding-set{
+  padding-right: calc(var(--bs-gutter-x) * 0.9);
+  padding-left: calc(var(--bs-gutter-x) * 0.9);
+}

@@ -1,0 +1,17 @@
+.see-more-btn:hover {
+  background-color: black;
+  color: white;
+  border-color: black;
+}
+/* 
+@media (max-width: 430px) {
+  .card-container {
+    width: 100vw !important;
+  }
+} */
+
+.container{
+  max-width: 94% !important;
+  margin-left: 3% !important;
+  margin-right: 3% !important;
+}

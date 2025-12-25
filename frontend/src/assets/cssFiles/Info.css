@@ -1,0 +1,12 @@
+.info-heading{
+  font-size: clamp(2.2rem, 3vw, 3.8rem);
+  /* font-weight: 700; */
+  letter-spacing: 0.03em;
+  /* margin-bottom: 1.2rem; */
+  color: #000;
+  line-height: normal;
+}
+
+.description-box{
+    font-size: clamp(1.1rem, 1.1vw, 1.3rem);
+}

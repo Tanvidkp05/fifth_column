@@ -1,0 +1,82 @@
+@media (max-width: 430px) {
+  .width-small {
+    width: 100vw !important;
+  }
+  .footer-title {
+    font-size: 2rem !important;
+  }
+  .foorter-btn {
+    /* padding: 6px 6px 6px 6px !important; */
+    font-size: 0.7rem !important;
+  }
+}
+
+.footer {
+  background-color: #f8f9fa;
+  padding: 20px;
+  text-align: center;
+}
+
+@media (max-width: 770px) {
+  .text-footer {
+    font-size: small;;
+  }
+  .text-footer ul{
+    gap: 8px !important;
+  }
+}
+
+.footer-talk-btn {
+  display: flex;
+  align-items: center;
+  gap: 0;
+  background: black;
+  border: none;
+  border-radius: 50px;
+  padding: 8px 10px;
+  cursor: pointer;
+  overflow: hidden;
+  transition: all 0.3s ease;
+}
+
+/* Text pill */
+.footer-talk-btn .btn-text {
+  padding: 8px 22px;
+  border-radius: 50px;
+  font-weight: 500;
+  transition: all 0.3s ease;
+  background-color: white;
+}
+
+/* Arrow circle */
+.footer-talk-btn .btn-arrow {
+  width: 40px;
+  height: 40px;
+  background: white;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-left: -10px;
+  transition: all 0.3s ease;
+}
+
+/* 🔥 Hover effect */
+.footer-talk-btn:hover {
+  gap: 15px;
+}
+
+.footer-talk-btn:hover .btn-text {
+  padding-right: 18px;
+}
+
+.footer-talk-btn:hover .btn-arrow {
+  transform: translateX(4px);
+  transform: rotate(45deg);
+
+}
+
+.rotate-45:hover {
+  transform: rotate(45deg);
+}
+

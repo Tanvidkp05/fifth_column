@@ -1,0 +1,26 @@
+.avl-margin {
+  margin-bottom: 2px !important;
+}
+
+.available-text {
+  color: #000; 
+}
+
+.social-icons svg {
+  font-size: 2rem;
+  color: #000; 
+  transition: color 0.3s ease;
+}
+
+.social-icons svg:hover {
+  color: #007bff; 
+}
+
+.social-icons a {
+  color: inherit; 
+  text-decoration: none;
+}
+
+.social-icons a:hover {
+  color: #007bff; 
+}
