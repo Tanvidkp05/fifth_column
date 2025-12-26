@@ -1,0 +1,19 @@
+.bg-custom {
+  background-color: #efefef;
+}
+
+.login-box{
+    width: 100%;
+    max-width: 420px;
+    border-radius: 8px;
+}
+
+.btn-login{
+    background-color: black;
+    color: white;
+}
+
+.btn-login:hover{
+    background-color: gray;
+    color: white;
+}

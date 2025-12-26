@@ -1,0 +1,57 @@
+.sidebar {
+  width: 220px;
+  min-height: 100vh;
+  background-color: #3a4370; /* dark blue sidebar */
+  color: #fff;
+  position: fixed;
+}
+
+.sidebar-logo img {
+  max-width: 150px;
+  filter: brightness(0) invert(1);
+}
+
+.sidebar-menu {
+  padding-left: 0;
+  margin-top: 20px;
+}
+
+.sidebar-menu .nav-link {
+  display: flex;
+  align-items: center;
+  color: #c1c3d6;
+  padding: 12px 20px;
+  font-weight: 500;
+  /* transition: background 0.2s, color 0.2s; */
+}
+
+.sidebar-menu .nav-link:hover {
+  background-color: #2c3152;
+  color: #fff;
+  text-decoration: none;
+}
+
+.sidebar-menu .nav-link svg {
+  margin-right: 10px;
+}
+
+.sidebar-footer {
+  font-size: 12px;
+  color: #c1c3d6;
+  border-top: 1px solid #2c3152;
+}
+
+/* Make sidebar fixed height or width */
+.sidebar {
+  width: 250px; /* adjust as needed */
+  min-height: 100vh;
+  background-color: #111; /* or your color */
+  color: white;
+}
+
+/* Content area to the right of sidebar */
+.content {
+  margin-left: 250px; /* same as sidebar width */
+  /* Optional: padding for spacing */
+  padding: 20px;
+}
